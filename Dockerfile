@@ -25,7 +25,7 @@ RUN CGO_ENABLED=0 GOOS=${TARGETOS:-linux} GOARCH=${TARGETARCH:-$(go env GOARCH)}
     -o audiologger .
 
 # Runtime stage
-FROM alpine:3.24
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.source="https://github.com/oszuidwest/zwfm-audiologger"
 LABEL org.opencontainers.image.description="ZuidWest FM audiologger"
