@@ -170,7 +170,7 @@ go vet ./...
 golangci-lint run --timeout=5m
 ```
 
-Requires Go 1.27.4 or higher and `ffmpeg`/`ffprobe` available in `PATH`.
+Requires Go 1.27.5 or higher and `ffmpeg`/`ffprobe` available in `PATH`.
 
 ## License
 
